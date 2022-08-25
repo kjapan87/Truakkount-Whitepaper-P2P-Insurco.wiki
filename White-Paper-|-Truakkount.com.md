@@ -60,6 +60,47 @@ Although these are 9 most common problems as faced by Nexus (or other P2P platfo
 Solution: Target Segment in short, medium & long-term focussing mainly on B2B Sales. 
 Detailed Working Model: Buil
 
+# Product
+In brief, our product is a Platform as a Service (PaaS), with its users being Regular Joes and various financial service companies. 
+There are 4 types of Users of this platform:
+* Regular Joes (main consumer)
+* Fincos (main consumer)
+* Platform Admin
+* Group Administrator
+
+## Regular Joes
+Truakkount offers to the Regular Joes the 4 main services on a Freemium Model:-
+* Integrated Closed Digital Wallet for Multiple Fiat & Cryptocurrencies with Wallet Management Dashboard
+* Financial Product aggregation & comparision
+* Self-Administered P2P Affinity groups formation
+* Personal Financial Advisory
+
+## Fincos
+Truakkount offers to the Fincos the 4 main services on a Freemium Model:-
+* Integrated Closed Digital Wallet for Multiple Fiat & Cryptocurrencies with Wallet Management Dashboard
+* Financial Product Listing
+* Cross-Selling/ReInsurance to Self-Administered P2P Affinity groups
+* Claim & Customer Behavioral data
+
+## Who is the Platform Administrator?
+Platform Administrator can be thought of as the Platform’s CEO and its responsibilities are:-  
+* Onboarding new Financial Companies
+* Creating New Self-Administered P2P Affinity groups
+* Appointing new P2P Group Administrators
+* Schemes & Freebies Campaign starting/ending
+* Newer/Additional Tech Development
+ 
+## Who is the Group Administrator?
+* Group Administrator Accounts are Regular Joes who through <Group’s Voting/Administrator's Voting> have been elevated to this role.
+* They can be thought of as the oracle of the Self-Administered P2P Affinity group. 
+* They are usually Subject matter experts with experience in Claims and/or Underwriting etc. 
+* For 1 Self-Administered P2P Affinity group there can be 2-3 Group Administrators with Specific tasks set such as Claims Management, Investment management  , member’s underwriting etc.
+
+# Business Model
+
+### Detailed Business Canvas 
+https://docs.google.com/presentation/d/1u0Nb_c9xAjDjNGvbkgmmbrxOgMiN40_EeTvW_X0LPWU/edit?usp=sharing
+
 # Appendix (Source, References, FYI, Misc.)
 
 ## Case Study of Nexus Mutual (a P2P based Insurance System)

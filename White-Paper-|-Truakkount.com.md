@@ -3,7 +3,7 @@ Insurance as a field has had an immense impact on human civilization. First intr
 
 The modern concept of Insurance’s basic structure remains the same  with technological and statistical advances built on the original Llyod’s framework, one thing remains unchanged i.e. the central authority accepting the risk by charging a premium in return for keeping the promise of paying for the quantifiable loss.
 
-The central authority acting as the sole arbitrator of loss-assessment and claims-management has what led to a spurt of Insurtech companies utilizing technologies such a Distributed Ledgers Technologies (DLTs), Blockchain, Cryptocurrencies and  trying to find a solutions for truly democratizing the Insurance structure thereby removing the conflict of interest wherein the arbitrator of loss assessment i.e. Insurcos is also the party solely affected by the severity of claims payout.   
+The discontent about central authority acting as the sole arbitrator of loss-assessment and claims-management has what led to a spurt of Insurtech companies utilizing technologies such a Distributed Ledgers Technologies (DLTs), Blockchain, Cryptocurrencies and  trying to find a solutions for truly democratized Insurance structure thereby removing the conflict of interest wherein the arbitrator of loss assessment i.e. Insurcos is also the party solely affected by the severity of claims payout.   
 
 There are many whitepapers and concepts related to Peer-to-Peer insurance (P2P) solutions as of 2022. One of such platforms is the concept floated by NexusMutual.io, through its whitepaper has acted as the base upon which Truakkount builds on and tries to find the solution not yet solved by NexusMutual and/or its competitors.
 
@@ -68,21 +68,21 @@ There are 4 types of Users of this platform:
 * Platform Admin
 * Group Administrator
 
-## Regular Joes
+## Regular Joes (Key Customer)
 Truakkount offers to the Regular Joes the 4 main services on a Freemium Model:-
 * Integrated Closed Digital Wallet for Multiple Fiat & Cryptocurrencies with Wallet Management Dashboard
 * Financial Product aggregation & comparision
 * Self-Administered P2P Affinity groups formation
 * Personal Financial Advisory
 
-## Fincos
+## Fincos (Key Partner)
 Truakkount offers to the Fincos the 4 main services on a Freemium Model:-
 * Integrated Closed Digital Wallet for Multiple Fiat & Cryptocurrencies with Wallet Management Dashboard
 * Financial Product Listing
 * Cross-Selling/ReInsurance to Self-Administered P2P Affinity groups
 * Claim & Customer Behavioral data
 
-## Who is the Platform Administrator?
+## Platform Administrator
 Platform Administrator can be thought of as the Platform’s CEO and its responsibilities are:-  
 * Onboarding new Financial Companies
 * Creating New Self-Administered P2P Affinity groups
@@ -90,7 +90,7 @@ Platform Administrator can be thought of as the Platform’s CEO and its respons
 * Schemes & Freebies Campaign starting/ending
 * Newer/Additional Tech Development
  
-## Who is the Group Administrator?
+## Group Administrator
 * Group Administrator Accounts are Regular Joes who through <Group’s Voting/Administrator's Voting> have been elevated to this role.
 * They can be thought of as the oracle of the Self-Administered P2P Affinity group. 
 * They are usually Subject matter experts with experience in Claims and/or Underwriting etc. 
@@ -98,7 +98,7 @@ Platform Administrator can be thought of as the Platform’s CEO and its respons
 
 # Business Model
 
-### Detailed Business Canvas 
+### Detailed Business Model Canvas 
 https://docs.google.com/presentation/d/1u0Nb_c9xAjDjNGvbkgmmbrxOgMiN40_EeTvW_X0LPWU/edit?usp=sharing
 
 # Appendix (Source, References, FYI, Misc.)

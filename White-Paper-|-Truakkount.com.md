@@ -4,6 +4,7 @@
 * Through this whitepaper our purpose is to introduce a Full Stack DeFi Solution aimed towards Affinity Groups (employees, associations, unions etc.), so that these groups can create self managed, self-financed, multi-currency pooled fund for group insurance or fund management. 
 * The usage of group is free for these affinity group members with a unique freemium subscription model for both end users and a key partners. 
 * We will explain the business model and underlying magic as to why adapting this solution might be the right fit for your needs.
+* The Timing is perfect for this platform because of large market demand and lack of competition for this customer segment. 
 * Try Beta version at [Tru Akkount](https://www.truakkount.com)
 
 # Background of the Need for a DeFi P2P System

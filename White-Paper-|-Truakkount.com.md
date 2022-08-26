@@ -1,5 +1,9 @@
 # Case for Zero Premium Insurance Policy
-Our aim is to introduce a Defi Solution to Affinity Groups, that will be able to 
+* Why pay a recurring premium to an Insurance company that neither you nor your associates/employees gets to reap the benefits of?
+* Premium paid goes towards policy administration and management of the fund and from the same fund you get your claim, so why do you need to pay to a 3rd party that you can pay yourself?
+* Through this whitepaper our purpose is to introduce a Full Stack DeFi Solution aimed towards Affinity Groups (employees, associations, unions etc.), so that these groups can create self managed, self-financed, multi-currency pooled fund for group insurance or fund management. 
+* The usage of group is free for these affinity group members with a unique freemium subscription model for both end users and a key partners. 
+* We will explain the business model and underlying magic as to why adapting this solution might be the right fit for your needs.
 
 # Background of the Need for a DeFi P2P System
 Insurance as a field has had an immense impact on human civilization. First introduced as a concept of state sponsored debt commutation by the Babylonians in the Hammurabi code to the 16th century concept of private companies’ accepting risk and insuring ships traveling to Americas, the concept of central authority granting a peace of mind to its subscriber i.e. citizens or policyholders has held its format even to the modern era of risk management. 
@@ -104,8 +108,9 @@ Platform Administrator can be thought of as the Platform’s CEO and its respons
 # Business Model
 
 ### Detailed Business Model Canvas 
-https://docs.google.com/presentation/d/1u0Nb_c9xAjDjNGvbkgmmbrxOgMiN40_EeTvW_X0LPWU/edit?usp=sharing
-![Image](https://drive.google.com/file/d/15CnodquHjRnvXNCSCsrJfaOk5WEbJRbx/view?usp=sharing)
+![Business Model Canvas](https://github.com/kjapan87/Truakkount-Whitepaper-P2P-Insurco/blob/7f0a5e9ca50f77bd8a54ec7137d82a6fe06d3f32/Truakkount%20BMC.png)
+
+
 # Appendix (Source, References, FYI, Misc.)
 
 ## Case Study of Nexus Mutual (a P2P based Insurance System)

@@ -106,6 +106,14 @@ Platform Administrator can be thought of as the Platform’s CEO and its respons
 * They are usually Subject matter experts with experience in Claims and/or Underwriting etc. 
 * For 1 Self-Administered P2P Affinity group there can be 2-3 Group Administrators with Specific tasks set such as Claims Management, Investment management  , member’s underwriting etc.
 
+## Customer Journey Map
+![CJM](https://github.com/kjapan87/Truakkount-Whitepaper-P2P-Insurco/blob/b7d4e73cc8b07807f5beb57adbc74ff205f842eb/Truakkount%20CJM.png)
+
+## Platform UI
+![UI](https://github.com/kjapan87/Truakkount-Whitepaper-P2P-Insurco/blob/b7d4e73cc8b07807f5beb57adbc74ff205f842eb/Truakkount%20UI.png)
+
+
+
 # Business Model
 
 ### Detailed Business Model Canvas 

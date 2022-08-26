@@ -1,10 +1,10 @@
 # Case for Zero Premium Insurance Policy
-* Why pay a recurring premium to an Insurance company that neither you nor your associates/employees gets to reap the benefits of?
+* Why pay a hefty premium to an Insurance company that neither you nor your associates/employees gets to reap the benefits of?
 * Premium paid goes towards policy administration and management of the fund and from the same fund you get your claim amount, so why do you need to pay to a 3rd party for something that you can do yourself?
 * Through this whitepaper our purpose is to introduce a Full Stack DeFi Solution aimed towards Affinity Groups (employees, associations, unions etc.), so that these groups can create self managed, self-financed, multi-currency pooled fund for group insurance or fund management. 
 * The usage of group is free for these affinity group members with a unique freemium subscription model for both end users and a key partners. 
 * We will explain the business model and underlying magic as to why adapting this solution might be the right fit for your needs.
-* Try Beta version at [Tru Akkount Platform](https://www.truakkount.com)
+* Try Beta version at [Tru Akkount](https://www.truakkount.com)
 
 # Background of the Need for a DeFi P2P System
 Insurance as a field has had an immense impact on human civilization. First introduced as a concept of state sponsored debt commutation by the Babylonians in the Hammurabi code to the 16th century concept of private companies’ accepting risk and insuring ships traveling to Americas, the concept of central authority granting a peace of mind to its subscriber i.e. citizens or policyholders has held its format even to the modern era of risk management. 
@@ -22,7 +22,7 @@ The concept paper written by the Founders of NexusMutual is the basis of P2P arg
 # Current P2P DeFi Problems and its Solution
 Truakkount takes on the challenge of solving the 9 core issues faced by any P2P DeFi platform (both Finco/Insurco), some of which has already been solved in the Beta Version, while other although remains unsolved but has been taken in consideration while drawing the system architecture and will be solved in the upgraded version.
 
-In summary the 9 problems faced by a general Finco/Insurco P2P platform are as follows:-
+**In summary the 9 problems faced by a general Finco/Insurco P2P platform are as follows:-**
 ## 1. Economies of Scale Issue and its Solution : 
 Increased Group size leads to increased Opex thereby reducing the cost-performance.
 Objective: Build products in which group size shouldn’t matter when calculating admin expenses or loss ratio.
@@ -70,7 +70,7 @@ Although these are 9 most common problems as faced by Nexus (or other P2P platfo
 Solution: Target Segment in short, medium & long-term focussing mainly on B2B Sales. 
 Detailed Working Model: Buil
 
-# Product
+# Platform Users' Role & Responsibilities
 In brief, our product is a Platform as a Service (PaaS), with its users being Regular Joes and various financial service companies. 
 There are 4 types of Users of this platform:
 * Regular Joes (main consumer)
@@ -178,6 +178,8 @@ Target Audience of Nexus P2P
 * Attractive Commision structure for P2P System brokers.
 * Finding the right Target market to sell.
 
+Request to Readers
+For Feedback or Connection
 
 
 

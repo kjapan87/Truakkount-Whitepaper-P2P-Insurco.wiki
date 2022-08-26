@@ -1,9 +1,10 @@
 # Case for Zero Premium Insurance Policy
 * Why pay a recurring premium to an Insurance company that neither you nor your associates/employees gets to reap the benefits of?
-* Premium paid goes towards policy administration and management of the fund and from the same fund you get your claim, so why do you need to pay to a 3rd party that you can pay yourself?
+* Premium paid goes towards policy administration and management of the fund and from the same fund you get your claim amount, so why do you need to pay to a 3rd party for something that you can do yourself?
 * Through this whitepaper our purpose is to introduce a Full Stack DeFi Solution aimed towards Affinity Groups (employees, associations, unions etc.), so that these groups can create self managed, self-financed, multi-currency pooled fund for group insurance or fund management. 
 * The usage of group is free for these affinity group members with a unique freemium subscription model for both end users and a key partners. 
 * We will explain the business model and underlying magic as to why adapting this solution might be the right fit for your needs.
+* Try Beta version at [Tru Akkount Platform](https://www.truakkount.com)
 
 # Background of the Need for a DeFi P2P System
 Insurance as a field has had an immense impact on human civilization. First introduced as a concept of state sponsored debt commutation by the Babylonians in the Hammurabi code to the 16th century concept of private companies’ accepting risk and insuring ships traveling to Americas, the concept of central authority granting a peace of mind to its subscriber i.e. citizens or policyholders has held its format even to the modern era of risk management. 

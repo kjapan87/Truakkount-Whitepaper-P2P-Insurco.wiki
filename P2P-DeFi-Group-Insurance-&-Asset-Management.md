@@ -25,14 +25,12 @@ Truakkount takes on the challenge of solving the 9 core issues faced by any P2P 
 
 **In summary the 9 problems faced by a general Finco/Insurco P2P platform are as follows:-**
 ## 1. Economies of Scale Issue and its Solution : 
-Increased Group size leads to increased Opex thereby reducing the cost-performance.
-Objective: Build products in which group size shouldn’t matter when calculating admin expenses or loss ratio.
-Solution: Platform Usage fees only charged.
-Detailed Working Model: Customer’s can form groups of any size with just accessing the platform by paying a Yearly Usage Fee only.
+
+<br>**Problem Statement:** Increased Group size leads to increased Opex thereby reducing the cost-performance. Therefore we must build and market such products in which group size shouldn’t matter when calculating admin expenses or loss ratio.
+Solution: We have designed the Platform in such a way that we don't ask for any sort of service fees from the Individual Users's perspective. We are planning on operating the Usage fees only charged. Customer’s can form groups of any size with just accessing the platform by paying a Yearly Usage Fee only.
 
 ## 2. Triggering Issue and its Solution : 
-Claims/Maturity triggering criteria are not explicitly quantifiable or fair.
-Objective: Triggering criteria should be clear and simple to be understood easily by the Customer (or Group) & especially the Assessor.
+<br> **Problem Statement**: Since Claims/Maturity triggering criteria are not explicitly quantifiable or fair.Triggering criteria should be clear and simple to be understood easily by the Customer (or Group) & especially the Assessor.
 Solution: asda 
 Detailed Working Model: Bui
 

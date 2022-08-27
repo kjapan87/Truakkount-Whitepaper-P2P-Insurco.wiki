@@ -118,7 +118,7 @@ Platform Administrator can be thought of as the Platform’s CEO and its respons
 ### Detailed Business Model Canvas 
 ![Business Model Canvas](https://github.com/kjapan87/Truakkount-Whitepaper-P2P-Insurco/blob/7f0a5e9ca50f77bd8a54ec7137d82a6fe06d3f32/Truakkount%20BMC.png)
 
-
+P2P DeFi Group Insurance & Asset Management
 
 
 

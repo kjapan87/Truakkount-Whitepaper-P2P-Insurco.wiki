@@ -5,7 +5,6 @@
 * The usage of group is free for these affinity group members with a unique freemium subscription model for both end users and a key partners. 
 * We will explain the business model and underlying magic as to why adapting this solution might be the right fit for your needs.
 * The Timing is perfect for this platform because of large market demand and lack of competition for this customer segment. 
-* Try Beta version at [Tru Akkount](https://www.truakkount.com)
 
 # Background of the Need for a DeFi P2P System
 Insurance as a field has had an immense impact on human civilization. First introduced as a concept of state sponsored debt commutation by the Babylonians in the Hammurabi code to the 16th century concept of private companies’ accepting risk and insuring ships traveling to Americas, the concept of central authority granting a peace of mind to its subscriber i.e. citizens or policyholders has held its format even to the modern era of risk management. 

@@ -1,5 +1,5 @@
 # Case for Zero Premium Insurance Policy
-* Why pay a hefty premium to an Insurance company that neither you nor your associates/employees gets to reap the benefits of?
+* Why pay a hefty premium to an Insurance company that neither you nor your associates or employees gets to reap the benefits of?
 * Premium paid goes towards policy administration and management of the fund and from the same fund you get your claim amount, so why do you need to pay to a 3rd party for something that you can do yourself?
 * Through this whitepaper our purpose is to introduce a Full Stack DeFi Solution aimed towards Affinity Groups (employees, associations, unions etc.), so that these groups can create self managed, self-financed, multi-currency pooled fund for group insurance or fund management. 
 * The usage of group is free for these affinity group members with a unique freemium subscription model for both end users and a key partners. 
@@ -25,49 +25,46 @@ Truakkount takes on the challenge of solving the 9 core issues faced by any P2P 
 
 **In summary the 9 problems faced by a general Finco/Insurco P2P platform are as follows:-**
 ## 1. Economies of Scale Issue and its Solution : 
-
-<br>**Problem Statement:** Increased Group size leads to increased Opex thereby reducing the cost-performance. Therefore we must build and market such products in which group size shouldn’t matter when calculating admin expenses or loss ratio.
-Solution: We have designed the Platform in such a way that we don't ask for any sort of service fees from the Individual Users's perspective. We are planning on operating the Usage fees only charged. Customer’s can form groups of any size with just accessing the platform by paying a Yearly Usage Fee only.
+<br>**Problem Statement:** Increased Group size leads to increased Operating expense and the network cost increases as number of nodes increase, thereby reducing the cost-performance. Therefore we must build and market such a DeFi platform in which group size shouldn’t matter when calculating admin expenses or loss ratio.
+<br><br>**Solution:** We have designed the Platform in such a way that from the Individual Users's perspective there are no incurred Service fees, from the DeFi platform's perspective the operating cost is only the Server Usage cost, and the Cost Burden falls solely on the shoulder of our Key Partners i.e. Banks and NBFC who are happy to shoulder that cost because it also includes customer acquisition cost. We are planning on operating with the premise that the Usage fees is only charged when the Pool is either reinsured or Management outsourced. Customer’s can form groups of any size with just accessing the platform on a Freemium model with Free Membership with value-added in-app purchases.
 
 ## 2. Triggering Issue and its Solution : 
-<br> **Problem Statement**: Since Claims/Maturity triggering criteria are not explicitly quantifiable or fair.Triggering criteria should be clear and simple to be understood easily by the Customer (or Group) & especially the Assessor.
-Solution: asda 
-Detailed Working Model: Bui
+<br> **Problem Statement**: Most of the Pooled insurance groups have a major pain point viz. Claims or Maturity triggering criteria are not explicitly quantifiable or fair because most of the DeFi models are not trying to be Full-Stack insurance companies (at least not yet), rather they try to act as the technology provider. Therefore the claim or maturity triggering criteria should be clear and simple to be understood easily by the Customer (or Group) & especially the Assessor and the criteria must be quantifiable so that there is no issue of lack of objectivity from oracle's perspective or from product's perspective.
+<br><br>**Solution:** So in order to solve this issue we have decided that the Insurance product or Saving instrument that the Key Partners list on our platform will have to be specifically built exclusively for our customer base's characteristics. For this reason we have made a pre-defined set of product features with associated trigger limitations, wherein certain criteria must be met in order for the claim to be triggered. <br>These pre-defined set of product features is decided by the Key Partners themselves (i.e. Banks or NBFCs) and they can do so through their Dashboard.  
 
 ## 3. Decision Tree Issue and its Solution : 
-Oracle based decision making should have redundancies.
-Objective: Redundancy must be in-built to reduce single-points-of-failure.
-Solution: two points of decision tree. First point of failure is Peer Voting System, and second redundancy built with an Subject Matter Expert acting as overseer.
-Detailed Working Model: Bui
+<br>**Problem Statement:** Redundancy must be in-built to reduce single-points-of-failure as Oracle based decision making should have redundancies.
+<br><br>**Solution:** We have created the decision making architecture in such a way that there are two points of decision tree. First point of failure is Peer Voting System, and then another redundancy is built with an Subject Matter Expert (for e.g. underwriter, Claims manager, etc.) acting as overseer, and depending on the group size and the amount of pooled resources we can increase the number of subject matter experts with weighted decision making powers leading to a highly redundant decision tree.
+
 ## 4. Learning Data Issue and its Solution : 
-Historic Data Not Available but required for better decision making at Claim step. Objective: Historic Data must be made available to all concerned parties for better decision-making.
-Solution: Transaction History (to confirm) is Available to All. 
-Detailed Working Model: All members of a single group can see all the in/out of the group fo
+<br>**Problem Statement:** Unless the DeFi platform is created by an Insurance company it doesn't have a lot of Historic Claims Data but data is vital for better decision making at Claim step. So, Historic Data must be made available to all concerned parties for better decision-making.
+<br><br>**Solution:** The UI and backend is designed in such a way that the entire Group's transaction history is available for all the members to see. Since, all members of a single group can see all the credit/debit of the group's pooled amount our platform can collect various data and transfer those data analytics to our decision tree architecture. Apart from this design feature, we as a company will also negotiate with several Data agencies to gather public data and use that learning data to optimize the group's decision making abilities.
+
 ## 5. Fraud Issue and its Solution : 
-Assessor-Claimant Nexus Fraud possible. Objective: Reduce the chance that the Assessor can collaborate with the Claimant.
-Solution: asda 
-Detailed Working Model: Buil
+<br>**Problem Statement:** Since in a P2P group there is a high risk of Assessor-Claimant nexus, such type of insurance fraud is possible. Therefore we must reduce the chance that the Assessor can collaborate with the Claimant and make fraudulent claims.
+<br><br>**Solution:** This type of fraud although can never be entirely eliminated, in our DeFi platform we have reduced the incentive to commit insurance fraud, by adding a punitive measure against the group's pooled resources and also incentivized group members to report any insurance fraud by providing a reward to report such fraudulent transaction. 
 
 ## 6. Fraud Reporting Issue and its Solution : 
-Low Incentive for P2P group to Flag Fraudulent reporting. Objective: Incentive & Disincentive to the group for a good/bad claim decision.
-Solution: asda 
-Detailed Working Model: Buil
+<br>**Problem Statement:** Tied to the problem number 5, for any Group member there is a low incentive to Flag Fraudulent claims. 
+<br><br>**Solution:** We have included a Reporting Incentive & Dis-incentive to the group for a good/bad claim decision by making the decision making as democratic as possible and adding an element of gamification in the decision process, inside the App which is available for all the group members. 
 
-## 7. Claims Payout Issue and its Solution : 
-Customer Expecting Indemnity based payout, instead of Lump-Sum. Objective: Customers (or Group) should be properly matched with the Product before finalizing sales.
-Solution: asda 
-Detailed Working Model: Buil
 
-## 8. Market Maker Issue and its Solution : 
-Attractive Commission structure for P2P System brokers. Objective: Devise a way to scale-up sustainably, with Break-even Broker Commission  Structure.
-Solution: asd 
-Detailed Working Model: Bui
+## 7. Claims Payout Issue and its Solution* : 
+<br>**Problem Statement:** Although for Health or General Insurance the most favourable products are often where the Customers expect Indemnity based payout, instead of Lump-Sum. Therefore the Customers (or Group) should be properly matched with the Product before finalizing sales.
+<br><br>**Solution:** In order to solve the Problem of Customer's expectations mismatch we have provided the Groups the leeway to create a tailor-made Claim payout option with the group member through its Group Admin can choose the Benefit format prior to pooling the resources. 
+<br><br> _*Problem Number 7,8, and 9 are not System issue rather a business issue._
 
-## 9. Target Market Issue and its Solution : 
-Finding the right Target market to sell.
-Although these are 9 most common problems as faced by Nexus (or other P2P platforms), it should not be taken as an exhaustive list. Objective: Primarily targeting those segments that have high growth opportunities and mass-selling appeal.
-Solution: Target Segment in short, medium & long-term focussing mainly on B2B Sales. 
-Detailed Working Model: Buil
+## 8. Market Maker Issue and its Solution* : 
+<br>**Problem Statement:** Currently DeFi platform relies on digital medium as its sales channel. So, we must devise a way to scale-up sustainably, with Break-even Broker Commission  Structure.
+<br><br>**Solution:** Part of Daily operational strategy and depends on a case by case basis for each agency/brokerage channels. We have tried to introduce an omni-channel approach to include sales agents and broker along with Digital channel as a means to finalize adaption within the Affinity groups. Omni-Channel approach with Attractive Commission structure for P2P System brokers will lead to buy-in from the sales channel as well.
+<br><br> _*Problem Number 7,8, and 9 are not System issue rather a business issue._
+
+## 9. Target Market Issue and its Solution* : 
+<br>**Problem Statement:** Finding the right Target market to sell. Primarily targeting those segments that have high growth opportunities and mass-selling appeal.
+<br><br>**Solution:** Instead of going for Mass-Market adaption we will focus on the B2B Target Segment in short, medium & long-term focusing mainly on Affinity Groups and B2B sales. 
+<br><br> _*Problem Number 7,8, and 9 are not System issue rather a business issue._
+
+<br><br>_Although these are 9 most common problems as faced by Nexus (or other P2P platforms), it should not be taken as an exhaustive list._
 
 # Platform Users' Role & Responsibilities
 In brief, our product is a Platform as a Service (PaaS), with its users being Regular Joes and various financial service companies. 
@@ -119,7 +116,6 @@ Platform Administrator can be thought of as the Platform’s CEO and its respons
 ![Business Model Canvas](https://github.com/kjapan87/Truakkount-Whitepaper-P2P-Insurco/blob/7f0a5e9ca50f77bd8a54ec7137d82a6fe06d3f32/Truakkount%20BMC.png)
 
 P2P DeFi Group Insurance & Asset Management
-
 
 
 

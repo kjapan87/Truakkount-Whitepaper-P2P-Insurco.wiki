@@ -26,18 +26,27 @@ Truakkount takes on the challenge of solving the 9 core issues faced by any P2P 
 ## 1. Economies of Scale Issue and its Solution : 
 <br>**Problem Statement:** Increased Group size leads to increased Operating expense and the network cost increases as number of nodes increase, thereby reducing the cost-performance. Therefore we must build and market such a DeFi platform in which group size shouldn’t matter when calculating admin expenses or loss ratio.
 <br><br>**Solution:** We have designed the Platform in such a way that from the Individual Users's perspective there are no incurred Service fees, from the DeFi platform's perspective the operating cost is only the Server Usage cost, and the Cost Burden falls solely on the shoulder of our Key Partners i.e. Banks and NBFC who are happy to shoulder that cost because it also includes customer acquisition cost. We are planning on operating with the premise that the Usage fees is only charged when the Pool is either reinsured or Management outsourced. Customer’s can form groups of any size with just accessing the platform on a Freemium model with Free Membership with value-added in-app purchases.
+<br><br>
+![Image](https://github.com/kjapan87/Truakkount-Whitepaper-P2P-Insurco/blob/0bae044bacbfc1ae0431afdf871cf243f6d23c6b/TA%20Problem%20Solution.png)
 
 ## 2. Triggering Issue and its Solution : 
 <br> **Problem Statement**: Most of the Pooled insurance groups have a major pain point viz. Claims or Maturity triggering criteria are not explicitly quantifiable or fair because most of the DeFi models are not trying to be Full-Stack insurance companies (at least not yet), rather they try to act as the technology provider. Therefore the claim or maturity triggering criteria should be clear and simple to be understood easily by the Customer (or Group) & especially the Assessor and the criteria must be quantifiable so that there is no issue of lack of objectivity from oracle's perspective or from product's perspective.
-<br><br>**Solution:** So in order to solve this issue we have decided that the Insurance product or Saving instrument that the Key Partners list on our platform will have to be specifically built exclusively for our customer base's characteristics. For this reason we have made a pre-defined set of product features with associated trigger limitations, wherein certain criteria must be met in order for the claim to be triggered. <br>These pre-defined set of product features is decided by the Key Partners themselves (i.e. Banks or NBFCs) and they can do so through their Dashboard.  
+<br><br>**Solution:** So in order to solve this issue we have decided that the Insurance product or Saving instrument that the Key Partners list on our platform will have to be specifically built exclusively for our customer base's characteristics. For this reason we have made a pre-defined set of product features with associated trigger limitations, wherein certain criteria must be met in order for the claim to be triggered. <br>These pre-defined set of product features is decided by the Key Partners themselves (i.e. Banks or NBFCs) and they can do so through their Dashboard.
+<br><br>  
+![Image](https://github.com/kjapan87/Truakkount-Whitepaper-P2P-Insurco/blob/0bae044bacbfc1ae0431afdf871cf243f6d23c6b/TA%20Problem%20Solution%20(1).png)
 
 ## 3. Decision Tree Issue and its Solution : 
 <br>**Problem Statement:** Redundancy must be in-built to reduce single-points-of-failure as Oracle based decision making should have redundancies.
 <br><br>**Solution:** We have created the decision making architecture in such a way that there are two points of decision tree. First point of failure is Peer Voting System, and then another redundancy is built with an Subject Matter Expert (for e.g. underwriter, Claims manager, etc.) acting as overseer, and depending on the group size and the amount of pooled resources we can increase the number of subject matter experts with weighted decision making powers leading to a highly redundant decision tree.
+<br><br>
+![Image](https://github.com/kjapan87/Truakkount-Whitepaper-P2P-Insurco/blob/0bae044bacbfc1ae0431afdf871cf243f6d23c6b/TA%20Problem%20Solution%20(2).png)
 
 ## 4. Learning Data Issue and its Solution : 
 <br>**Problem Statement:** Unless the DeFi platform is created by an Insurance company it doesn't have a lot of Historic Claims Data but data is vital for better decision making at Claim step. So, Historic Data must be made available to all concerned parties for better decision-making.
 <br><br>**Solution:** The UI and backend is designed in such a way that the entire Group's transaction history is available for all the members to see. Since, all members of a single group can see all the credit/debit of the group's pooled amount our platform can collect various data and transfer those data analytics to our decision tree architecture. Apart from this design feature, we as a company will also negotiate with several Data agencies to gather public data and use that learning data to optimize the group's decision making abilities.
+<br><br>
+![Image](https://github.com/kjapan87/Truakkount-Whitepaper-P2P-Insurco/blob/0bae044bacbfc1ae0431afdf871cf243f6d23c6b/TA%20Problem%20Solution%20(3).png)
+
 
 ## 5. Fraud Issue and its Solution : 
 <br>**Problem Statement:** Since in a P2P group there is a high risk of Assessor-Claimant nexus, such type of insurance fraud is possible. Therefore we must reduce the chance that the Assessor can collaborate with the Claimant and make fraudulent claims.
@@ -46,6 +55,8 @@ Truakkount takes on the challenge of solving the 9 core issues faced by any P2P 
 ## 6. Fraud Reporting Issue and its Solution : 
 <br>**Problem Statement:** Tied to the problem number 5, for any Group member there is a low incentive to Flag Fraudulent claims. 
 <br><br>**Solution:** We have included a Reporting Incentive & Dis-incentive to the group for a good/bad claim decision by making the decision making as democratic as possible and adding an element of gamification in the decision process, inside the App which is available for all the group members. 
+<br><br>
+![Image](https://github.com/kjapan87/Truakkount-Whitepaper-P2P-Insurco/blob/ad84232d690cf94ad0b032e6939d154194551802/TA%20Problem%20Solution%20(5).png)
 
 
 ## 7. Claims Payout Issue and its Solution* : 
